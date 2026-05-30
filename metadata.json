@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Heart 2 Hertz Player",
+  "description": "A premium Instagram audio player interface for Heart 2 Hertz, India\u0027s 1st custom song-making company.",
+  "requestFramePermissions": [
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
